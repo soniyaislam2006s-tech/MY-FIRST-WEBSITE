@@ -1,0 +1,28 @@
+.container{
+    display: flex;
+    justify-content: center;
+}
+img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+
+}
+button{
+    background-color: blue;
+    color: aliceblue;
+    padding: 7px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+button:hover{
+    background-color: aqua;
+    cursor: pointer;
+}
+.card{
+    border: 1px solid black;
+    gap: 0px;
+    padding: 50px 50px;
+    background-color: aliceblue;
+}
